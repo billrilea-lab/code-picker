@@ -1,10 +1,16 @@
 # Code Picker — Free Taste
 
-Short codes that get you working with AI today — then they grow with you.
+**We see your code — and we help you pick better code to move your application
+forward. Build faster. Build better. Enjoy happy customers.**
 
-A **code** is a short word you type into your AI chat (like `2424`) that loads a
-complete, tested work order: what to do, in what order, with proof at the end.
-No prompt-engineering degree. Type the code, name your target, watch it work.
+Short, tested codes for your AI chat — plain words, honest prices, and real
+people behind them who put in the work.
+
+New to AI? You're in the right place — this was built for you. A **code** is
+one short word you type into your AI chat (like `2424`), and it loads a
+complete work order: what to do, step by step, with proof at the end.
+No jargon, no degree, no guesswork — type the code, name what you're
+working on, and watch it go to work.
 
 ## Free: 2424 — Review, then improve twice
 
@@ -55,3 +61,12 @@ a lot of work went into them, and the price is deliberately cheap.
 
 *Catalog descriptions are summaries. The codes themselves are delivered
 after purchase — what's here is the menu, not the meal.*
+
+---
+
+**Start free:** the full 2424 code costs nothing — take it, use it, keep it.
+When you're ready for more, each edition is $20, and updates are $2 a month
+if you want them — always optional, never required. Questions?
+desk@lemdev.com — a person answers.
+
+*Code Picker is a LemDev product — [LemDev.com](https://lemdev.com).*
