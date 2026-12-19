@@ -43,7 +43,7 @@ Updates subscription: $2/month ($24/year), optional.
 - **CHECK9z** — completeness check before anything ships
 - **SHOW9z** — show the work so it can be believed
 - **PITCH9z** — a pitch built on the proof
-- **REA9z** — reverse-engineer anything, steal list first
+- **REA9z** — reverse-engineer anything, takeaways first
 
 ## Edition 6 — Learn & Grow (4 codes) · $20
 - **TRAIN9z** — turn the work into lessons
