@@ -1,10 +1,10 @@
-# The 10 Editions — Catalog
+# The Editions — Catalog
 
 Summaries only. The full codes are delivered after purchase ($20 per edition).
 Updates subscription: $2/month ($24/year), optional.
 
 ## Edition 1 — Start Here (7 codes) · $20
-- **4242** — the master build loop for the LemDots workbench
+- **4242** — the master build loop
 - **2424** — review first, improve twice, then start *(also free — see the repo)*
 - **TEMPLATE** — the master template every new code is built from
 - **IDEA9z** — turn a raw idea into a workable shape
@@ -43,7 +43,7 @@ Updates subscription: $2/month ($24/year), optional.
 - **CHECK9z** — completeness check before anything ships
 - **SHOW9z** — show the work so it can be believed
 - **PITCH9z** — a pitch built on the proof
-- **REA9z** — reverse-engineer anything, takeaways first
+- **REA9z** — reverse-engineer anything, steal list first
 
 ## Edition 6 — Learn & Grow (4 codes) · $20
 - **TRAIN9z** — turn the work into lessons
@@ -80,3 +80,18 @@ Updates subscription: $2/month ($24/year), optional.
 - **BENCH9z** — grade models against a sealed holdout
 - **HOST9z** — serve local models so they stay up
 - **DASH9z** — dashboard truth pass: grade the numbers against reality
+
+## Edition 11 — Sell & Grow (4 codes) · $20
+- **OFFER9z** — write the offer a stranger gets in ten seconds
+- **SEO9z** — titles and search words from the page's real contents
+- **POST9z** — one post, its caption, and a pinned comment, staged never posted
+- **EMAIL9z** — one delivery or announcement email, honest timing, drafted never sent
+
+## Edition 13 — Vibe Coding, Fixed (6 codes) · $20
+*Live since Dec 24, 2026 — on the store shelf at https://store.lemdev.com/code-sets/edition-13.html ($20, delivered same-day by email, by hand). Edition 12 is in the workshop — coming soon. This edition's free taste, 2424, already lives in Edition 1 and is not counted again; the 12-scenario bank rides along as the field guide, not a code.*
+- **DIFF9z** — corrected work stays corrected: backup first, small edits, the diff is the proof
+- **FUNNEL9z** — one home per app: every chat, where you left off, one next step
+- **UNDO9z** — save-point before every AI change, and test the second thing after it
+- **RULES9z** — one rules file the AI re-reads at the start of every session
+- **SLICE9z** — one slice at a time, prove it, then the next
+- **SCAN9z** — secrets-and-doors scan before anything ships
